@@ -1,0 +1,10 @@
+[
+  { "id": 1, "userId": 1, "title": "Красивый закат сегодня", "body": "Смотрите какой цвет неба сегодня вечером.", "avatarUrl": "https://i.pravatar.cc/150?img=1" },
+  { "id": 2, "userId": 2, "title": "Новый кофе-мастер-класс", "body": "Приходите все в субботу к 18:00.", "avatarUrl": "https://i.pravatar.cc/150?img=2" },
+  { "id": 3, "userId": 3, "title": "Прогулка по парку", "body": "Сегодня в парке очень спокойно и красиво.", "avatarUrl": "https://i.pravatar.cc/150?img=3" },
+  { "id": 4, "userId": 4, "title": "Новая книга про Котлин", "body": "Начал читать про кортуины, пока неплохо.", "avatarUrl": "https://i.pravatar.cc/150?img=4" },
+  { "id": 5, "userId": 5, "title": "Утренний бег", "body": "Пробежал 5 км до работы.", "avatarUrl": "https://i.pravatar.cc/150?img=5" },
+  { "id": 6, "userId": 6, "title": "Домашная пицца", "body": "Сегодня готовил пиццу с грибами и сыром.", "avatarUrl": "https://i.pravatar.cc/150?img=6" },
+  { "id": 7, "userId": 7, "title": "Нашел новый плейлист", "body": "Классный фон для работы и учебы.", "avatarUrl": "https://i.pravatar.cc/150?img=7" },
+  { "id": 8, "userId": 8, "title": "Вечернее кино", "body": "Посоветуйте фильм на вечер.", "avatarUrl": "https://i.pravatar.cc/150?img=8" }
+]

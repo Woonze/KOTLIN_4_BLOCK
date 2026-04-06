@@ -1,0 +1,5 @@
+[
+  { "city": "Moscow", "temp": -3, "condition": "snow" },
+  { "city": "New York", "temp": -1, "condition": "cloudy" },
+  { "city": "Tokyo", "temp": 11, "condition": "rain" }
+]

@@ -1,0 +1,22 @@
+[
+  { "id": 1, "full_name": "JetBrains/kotlin", "description": "The Kotlin Programming Language", "stargazers_count": 48000, "language": "Kotlin" },
+  { "id": 2, "full_name": "Kotlin/kotlinx.coroutines", "description": "Library support for Kotlin coroutines", "stargazers_count": 13000, "language": "Kotlin" },
+  { "id": 3, "full_name": "android/compose-samples", "description": "Official Jetpack Compose samples", "stargazers_count": 19000, "language": "Kotlin" },
+  { "id": 4, "full_name": "square/retrofit", "description": "Type-safe HTTP client for Android and Java", "stargazers_count": 43000, "language": "Java" },
+  { "id": 5, "full_name": "coil-kt/coil", "description": "Image loading for Android backed by Kotlin coroutines", "stargazers_count": 11000, "language": "Kotlin" },
+  { "id": 6, "full_name": "ktorio/ktor", "description": "Framework for creating connected systems", "stargazers_count": 14000, "language": "Kotlin" },
+  { "id": 7, "full_name": "android/nowinandroid", "description": "A fully functional Android app built with Kotlin and Jetpack Compose", "stargazers_count": 20000, "language": "Kotlin" },
+  { "id": 8, "full_name": "square/okhttp", "description": "Square's meticulous HTTP client for Java and Kotlin", "stargazers_count": 47000, "language": "Kotlin" },
+  { "id": 9, "full_name": "google/gson", "description": "A Java serialization and deserialization library", "stargazers_count": 23000, "language": "Java" },
+  { "id": 10, "full_name": "Kotlin/kotlinx.serialization", "description": "Kotlin multiplatform serialization", "stargazers_count": 5200, "language": "Kotlin" },
+  { "id": 11, "full_name": "android/architecture-samples", "description": "A collection of samples for Android architecture", "stargazers_count": 45000, "language": "Kotlin" },
+  { "id": 12, "full_name": "mockk/mockk", "description": "Mocking library for Kotlin", "stargazers_count": 5900, "language": "Kotlin" },
+  { "id": 13, "full_name": "arrow-kt/arrow", "description": "Functional companion to Kotlin's standard library", "stargazers_count": 6600, "language": "Kotlin" },
+  { "id": 14, "full_name": "cashapp/turbine", "description": "A small testing library for kotlinx.coroutines Flow", "stargazers_count": 2000, "language": "Kotlin" },
+  { "id": 15, "full_name": "insertkoinio/koin", "description": "Pragmatic lightweight dependency injection framework", "stargazers_count": 9500, "language": "Kotlin" },
+  { "id": 16, "full_name": "firebase/firebase-android-sdk", "description": "Firebase Android SDK", "stargazers_count": 4500, "language": "Java" },
+  { "id": 17, "full_name": "realm/realm-kotlin", "description": "Realm Kotlin SDK", "stargazers_count": 1200, "language": "Kotlin" },
+  { "id": 18, "full_name": "airbnb/mavericks", "description": "Android on Autopilot", "stargazers_count": 5300, "language": "Kotlin" },
+  { "id": 19, "full_name": "androidx/androidx", "description": "Development environment for Jetpack Compose and AndroidX", "stargazers_count": 5900, "language": "Kotlin" },
+  { "id": 20, "full_name": "chrisbanes/tivi", "description": "Tivi is a TV show tracking Android app", "stargazers_count": 6500, "language": "Kotlin" }
+]
